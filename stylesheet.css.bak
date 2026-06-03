@@ -1,0 +1,244 @@
+:root {
+	 --white: #FFFFF5;
+	 --black: #262624;
+	 --dark-green: #3B4A33;
+	 --sage: #608A51;
+	 --dark-white: #FAF7F7;
+	 --purple-grey: #7D727A; /*TO THINK ABOUT IT */
+}
+
+* {
+	 margin: 0;
+	 padding: 0;
+	 box-sizing: border-box;
+}
+
+body {
+     background-color: var(--dark-white);
+	 color: var(--black);
+	 font-family: "Roboto", sans-serif;
+}
+
+header {
+	 display: flex;
+	 align-items: center;
+	 padding: 1em;
+	 justify-content: space-between;
+}
+
+header nav {
+	 position: absolute;
+     left: 50%;
+     transform: translateX(-50%);
+}
+
+@media only screen and (max-width: 875px) {
+	 header nav {
+		 display: none;
+	 }
+}
+
+.header-logo {
+	 font-family: "Black Ops One", system-ui;
+	 color: var(--dark-green);
+	 text-transform: uppercase;
+}
+
+.navbar li {
+	 display: inline;
+	 list-style-type: none;
+	 padding: 1.5em;
+}
+
+.navbar li a {
+	 text-decoration: none;
+	 color: var(--dark-green);
+}
+
+.navbar li a:hover {
+	 color: var(--sage);
+}
+
+.navbar-login {
+	 background-color: var(--dark-green);
+	 color: var(--white);
+	 padding: 0.5em 1em;
+	 width: 100px;
+	 text-align: center;
+	 border-radius: 5px;
+}
+
+.navbar-login:hover {
+	 background-color: var(--sage);
+	 color: var(--dark-green);
+	 cursor: pointer;
+}
+
+main {
+	 margin-top: 4em;
+	 margin-bottom: 10em;
+}
+
+h1, .page-subtitle {
+	 text-align: center;
+}
+
+.pricing-plans-flexbox-container {
+	 display: flex;
+	 flex-wrap: wrap;
+	 gap: 2em;
+	 justify-content: center;
+	 margin-top: 3em;
+}
+
+
+.pricing-plan {
+	 background-color: var(--white);
+	 padding: 0.5em;
+	 border-radius: 10px;
+	 width: 220px;
+}
+
+.pricing-plan-header {
+	 background-color: var(--sage);
+	 border-radius: 10px;
+	 padding: 1.5em;
+}
+
+.plan-title {
+	 color: var(--black);
+	 text-transform: uppercase;
+	 font-size: 1.2em;
+}
+
+.plan-price {
+	 color: var(--white);
+}
+
+.price-number {
+	 font-size: 1.8em;
+}
+
+.plan-description {
+	 color: var(--dark-green);
+	 font-family: "Raleway", sans-serif;
+	 font-size: 0.8em;
+	 padding: 1em 0;
+}
+
+.choose-plan-button {
+	 background-color: var(--dark-green);
+	 color: var(--white);
+	 padding: 0.5em 1.5em;
+	 border: none;
+	 border-radius: 6px;
+	 margin: 0 auto;
+	 display: block;
+}
+
+.choose-plan-button:hover {
+	 background-color: var(--dark-white);
+	 color: var(--dark-green);
+	 cursor: pointer;
+}
+
+.plan-perks {
+	 color: var(--black);
+	 padding: 2em;
+	 font-family: "Raleway", sans-serif;
+	 font-size: 0.8em;
+}
+
+footer {
+	 background-color: var(--sage);
+	 padding-top: 0.8em;
+	 padding-bottom: 0.4rem;
+}
+
+.footer-flexbox-container {
+	 display: flex;
+	 flex-wrap: wrap;
+	 column-gap: 10em;
+	 row-gap: 2em;
+	 justify-content: space-between;
+	 margin: 2em auto 2.5em auto;
+	 width: 80%;
+	 
+}
+
+.footer-flexbox-item {
+	 flex: 1;
+}
+
+.footer-logo {
+	 font-family: "Black Ops One", system-ui;
+	 color: var(--dark-green);
+	 text-transform: uppercase;
+	 font-size: 2em;
+	 overflow: hidden;
+	 text-align: center;
+}
+
+.footer-tagline {
+	 color: var(--white);
+	 text-align: center;
+	 font-size: 0.9em;
+}
+
+.socials-icons-flexbox-container {
+	 display: flex;
+	 justify-content: space-evenly;
+	 align-items: center;
+}
+
+.socials-icons-flexbox-container a {
+	 padding: auto 1.5em;
+}
+
+
+.footer-navbar {
+	 list-style-type: none;
+}
+
+.footer-navbar li {
+	 padding: 0.4em;
+}
+
+.footer-navbar-link {
+	 text-decoration: none;
+	 color: var(--white);
+}
+
+.footer-navbar-link:hover {
+	 color: var(--dark-green);
+}
+
+.footer-term-privacy-copyright-flexbox {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     text-align: center;
+     /*gap: 0.75rem;*/
+}
+
+.term-privacy-links-flexbox {
+	 display: flex;
+     gap: 2rem;
+     justify-content: center;
+     flex-wrap: wrap;
+}
+
+.term-privacy-links-flexbox a {
+	 text-decoration: none;
+	 color: var(--white);
+	 font-size: 0.8em;
+}
+
+.term-privacy-links-flexbox a:hover {
+	 color: var(--dark-green);
+}
+
+.copyright {
+	 color: var(--dark-green);
+	 font-size: 0.7em;
+}

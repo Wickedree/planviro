@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <title></title>
+     <meta charset="UTF-8"/>
+     <meta name="viewport" content="width=device-width,initial-scale=1" />
+     <link rel="stylesheet" href="stylesheet.css">
+	 <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+     <header>
+	     <div class="header-logo">Planviro</div>
+		 
+		 <nav>
+		     <ul class="navbar">
+			     <li><a href="">Home</a></li>
+				 <li><a href="">Resources</a></li>
+				 <li><a href="">Pricing</a></li>
+				 <li><a href="">About Us</a></li>
+			 </ul>
+		 </nav>
+		 
+		 <div class="navbar-login">Log in</div>
+	 </header>
+	 
+	 <main>
+	     <h1>Pick your plan. Start building</h1>
+		 <p class="page-subtitle">Choose the plan that fits you</p>
+		 
+		 <div class="pricing-plans-flexbox-container">
+		     <div class="pricing-plan">
+			     <div class="pricing-plan-header">
+			         <p class="plan-title">Free</p>
+				     <p class="plan-price"><span class="price-number">$0</span> / month</p>
+				     <p class="plan-description">For individuals getting started and exploring the platform.</p>
+				     <button class="choose-plan-button">Choose Plan</button>
+				 </div>
+				 
+				 <div>
+				     <ul class="plan-perks">
+				         <li>Basic feature access</li>
+					     <li>Limited projects (e.g., 1–3)</li>
+					     <li>Community support</li>
+					     <li>Core templates included</li>
+						 <li>Cloud sync across devices</li>
+				     </ul>
+				 </div>
+			 </div>
+			 
+			 <div class="pricing-plan">
+			     <div class="pricing-plan-header">
+			         <p class="plan-title">Starter</p>
+				     <p class="plan-price"><span class="price-number">$9.99</span> / month</p>
+				     <p class="plan-description">For solo users who need more flexibility and fewer limits.</p>
+				     <button class="choose-plan-button">Choose Plan</button>
+				 </div>
+				 
+				 <div>
+				     <ul class="plan-perks">
+				         <li>Everything in Free</li>
+					     <li>Increased project limit</li>
+					     <li>Priority email support</li>
+					     <li>Customizable templates</li>
+						 <li>Basic integrations</li>
+				     </ul>
+				 </div>
+			 </div>
+			 
+			 <div class="pricing-plan">
+			     <div class="pricing-plan-header">
+			         <p class="plan-title">Pro</p>
+				     <p class="plan-price"><span class="price-number">$29.95</span> / month</p>
+				     <p class="plan-description">For professionals who rely on advanced tools and workflows.</p>
+				     <button class="choose-plan-button">Choose Plan</button>
+				 </div>
+				 
+				 <div>
+				     <ul class="plan-perks">
+				         <li>Everything in Starter</li>
+					     <li>Unlimited projects</li>
+					     <li>Advanced integrations (API, tools)</li>
+					     <li>Collaboration features</li>
+						 <li>Analytics dashboard</li>
+						 <li>Faster processing / performance tier</li>
+				     </ul>
+				 </div>
+			 </div>
+			 
+			 <div class="pricing-plan">
+			     <div class="pricing-plan-header">
+			         <p class="plan-title">Team</p>
+				     <p class="plan-price"><span class="price-number">$79</span> / month</p>
+				     <p class="plan-description">For teams that need collaboration, control, and scalability.</p>
+				     <button class="choose-plan-button">Choose Plan</button>
+				 </div>
+				 
+				 <div>
+				     <ul class="plan-perks">
+				         <li>Everything in Pro</li>
+					     <li>Multi-user workspace</li>
+					     <li>Role & permission controls</li>
+					     <li>Team billing & invoicing</li>
+						 <li>Shared assets & libraries</li>
+						 <li>Dedicated priority support</li>
+				     </ul>
+				 </div>
+			 </div>
+		 </div>
+		 
+	 </main>
+	 
+	 <footer>
+	     <div class="footer-flexbox-container">
+	         <div class="footer-flexbox-item">
+		         <p class="footer-logo">Planviro</p>
+			     <p class="footer-tagline">plan smarter, build faster</p>
+				 <div class="socials-icons-flexbox-container">
+			         <a href=""><img src="media/facebook-icon-white.svg" width="30"></a>
+			         <a href=""><img src="media/instagram-icon-white.svg" width="26"></a>
+					 <a href=""><img src="media/twitter-icon-white.svg" width="30"></a>
+				 </div>
+		     </div>
+		 
+		     <div class="footer-flexbox-item">
+		         <nav>
+		         <ul class="footer-navbar">
+			         <li><a href="" class="footer-navbar-link">Home</a></li>
+				     <li><a href="" class="footer-navbar-link">Resources</a></li>
+				     <li><a href="" class="footer-navbar-link">Pricing</a></li>
+				     <li><a href="" class="footer-navbar-link">About Us</a></li>
+			     </ul>
+		         </nav>
+		     </div>
+		 
+		     <div class="footer-flexbox-item">
+		         <nav>
+			     <ul class="footer-navbar">
+			         <li><a href="" class="footer-navbar-link">Contact</a></li>
+				     <li><a href="" class="footer-navbar-link">FAQ</a></li>
+				     <li><a href="" class="footer-navbar-link">Terms & Conditions</a></li>
+				     <li><a href="" class="footer-navbar-link">About Us</a></li>
+			     </ul>
+			     </nav>
+		     </div>
+		 </div>
+		 
+		 <div class="footer-term-privacy-copyright-flexbox">
+		     <a href="" style="grid-area:terms">Terms & Conditions</a>
+			 <a href="" style="grid-area:privacy">Privacy Policy</a>
+	         <p class="copyright" style="grid-area:copyright">© 2026 Planviro - Crafted for modern teams. All rights reserved.</p>
+		 </div>
+	 </footer>
+</body>
+
+</html>
